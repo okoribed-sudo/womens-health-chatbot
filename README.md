@@ -23,3 +23,12 @@ Telegram Bot → Make.com → Google Gemini → Airtable + Google Calendar
 - Prompt rules matter more than model choice
 - Free-tier API limits can switch off an instant-trigger scenario
 - Test with messy, realistic chats
+
+
+## Screenshots
+
+![Telegram intro and booking](chatbot-screenshots/1-telegram-intro-and-booking.png)
+![Booking, cancel and urgent](chatbot-screenshots/2-telegram-booking-cancel-urgent.png)
+![Make workflow](chatbot-screenshots/4-make-workflow.png)
+![Airtable patient records](chatbot-screenshots/5-airtable-patient-records.png)
+![Airtable appointment records](chatbot-screenshots/6-airtable-appointment-records.png)
