@@ -27,8 +27,21 @@ Telegram Bot → Make.com → Google Gemini → Airtable + Google Calendar
 
 ## Screenshots
 
-![Telegram intro and booking](chatbot-screenshots/1-telegram-intro-and-booking.png)
-![Booking, cancel and urgent](chatbot-screenshots/2-telegram-booking-cancel-urgent.png)
-![Make workflow](chatbot-screenshots/4-make-workflow.png)
-![Airtable patient records](chatbot-screenshots/5-airtable-patient-records.png)
+### Telegram chat: registration and booking
+![Telegram booking chat 1](chatbot-screenshots/1-telegram-booking-chat.png)
+![Telegram booking chat 2](chatbot-screenshots/2-telegram-booking-chat.png)
+
+### Telegram chat: urgent case
+![Telegram urgent reply](chatbot-screenshots/3-telegram-urgent.png)
+
+### Make workflow
+![Make workflow](chatbot-screenshots/make-workflow.png)
+
+### Airtable database
+![Airtable patient records](chatbot-screenshots/5-airtable-patients-record.png)
 ![Airtable appointment records](chatbot-screenshots/6-airtable-appointment-records.png)
+
+### Google Calendar
+![Google Calendar alert](chatbot-screenshots/7-google-calendar.png)
+
+
